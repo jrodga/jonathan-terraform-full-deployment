@@ -1,0 +1,30 @@
+# Terraform files (DO NOT COMMIT)
+
+# Terraform working directory containing provider plugins
+.terraform/
+
+# Terraform state files
+# These contain sensitive information such as resource IDs and IPs
+terraform.tfstate
+terraform.tfstate.backup
+.terraform.lock.hcl
+# Terraform variable files
+# Often contain secrets or environment-specific values
+**/variable.tf
+*.tfvars
+*.tfvars.json
+# SSH keys (SECURITY)
+
+# Private keys should NEVER be committed
+*.pem
+*.key
+# Environment variables / secrets
+.env
+# macOS metadata files
+.DS_Store
+# VS Code settings (local developer config)
+.vscode/
+# Logs & temporary files
+*.log
+*.tmp
+
